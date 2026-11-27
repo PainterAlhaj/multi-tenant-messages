@@ -42,7 +42,7 @@ A RESTful messaging backend built with Node.js, Express.js, and MongoDB. It supp
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/PainterAlhaj/multi-tenant-messages.git
 cd mulit-tenant-messages
 ```
 
