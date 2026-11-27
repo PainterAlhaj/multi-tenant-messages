@@ -43,8 +43,11 @@ A RESTful messaging backend built with Node.js, Express.js, and MongoDB. It supp
 
 ```bash
 git clone https://github.com/PainterAlhaj/multi-tenant-messages.git
-cd multi-tenant-messages-main
+cd multi-tenant-messages
 ```
+
+**Note:** If you download the ZIP from GitHub, use 
+`cd multi-tenant-messages-main`.
 
 ### 2. Install dependencies
 
